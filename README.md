@@ -1,6 +1,8 @@
 # AI 制作的游戏合集 / Awesome AI-Built Games（中文版）
 
-本合集收录 144 款主要由 AI 编写代码、可直接游玩的游戏，大多点开链接就能在浏览器里玩，少数需下载或在手机上玩。每个条目都注明了可玩链接和 AI 工具 / 引擎，35 款配有截图。
+本合集收录 144 款主要由 AI 编写代码、可直接游玩的游戏，大多点开链接就能在浏览器里玩，少数需下载或在手机上玩。每个条目都注明了可玩链接和 AI 工具 / 引擎，36 款配有截图。
+
+> ⭐ 高星口径：这里的星数指游戏本身的开源 GitHub 仓库星数，不是本合集仓库的星数，也不是可玩网站的热度。很多游戏只是可玩网站、没有公开仓库，这种没有星数可标。高星阈值为 GitHub 仓库星数 ≥ 500（≥ 1000 的只有 2 款，不足 5 款，故降到 ≥ 500），星数均为 2026-12-11 当天核对。高星游戏共 3 款：[Claude of Duty](#动作射击) 3,549 ⭐、[World of ClaudeCraft](#冒险开放世界) 2,369 ⭐、[The Long Silence](#冒险开放世界) 527 ⭐。
 
 ## 目录
 
@@ -15,7 +17,8 @@
 
 - 整理日期：2026-12-11
 - 游戏总数：**144 款**（去重后）：动作射击 29、赛车载具 24、冒险开放世界 20、模拟策略 33、解谜文字问答 21、街机复古 17
-- 截图：35 款有来源提供的截图，其余暂无公开截图，欢迎补充；截图来自 aviaryan/awesome-ai-games。
+- 截图：36 款配有截图（35 款来自 aviaryan/awesome-ai-games，1 款来自游戏本身的 GitHub 仓库），其余暂无公开截图，欢迎补充。
+- ⭐ 高星：3 款（GitHub ≥ 500 ⭐，2026-12-11 核对）——Claude of Duty 3,549 ⭐、World of ClaudeCraft 2,369 ⭐、The Long Silence 527 ⭐。
 - 来源：[lappemic/awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games) 114 款；[aviaryan/awesome-ai-games](https://github.com/aviaryan/awesome-ai-games) 35 款；重复 5 款已去重。
 - 条目、链接、AI 工具 / 引擎、奖项均来自上述来源，未编造；未注明的信息写为“未注明”。
 
@@ -44,7 +47,7 @@
   ![Claude of Duty: Vibe Slops II 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/vibe-slops-ii.webp)
 - **[Modern Claudefare](https://www.modernclaudefare.com/)** — 受《使命召唤 / 现代战争》多人模式启发，含 Rust、Nuketown、Highrise、Terminal 等地图；有机器人和最多 4 人多人对战（含语音），团队死斗 / 自由混战模式，程序化武器，支持手柄，面向桌面端。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-08-03（来源估计）。类似《使命召唤：现代战争》。AI 工具 / 引擎：未注明 · Three.js。
   ![Modern Claudefare 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/modern-claudefare.webp)
-- **[Claude of Duty](https://ericspencer.us/Claude-of-Duty/)** — 受现代《使命召唤》第一人称射击启发，与 Vibe Slops II 是不同作品；程序化美术与音频，含机瞄、侧身和 AI。备注：源自 aviaryan/awesome-ai-games；开源地址见来源；上线时间约 2026-07-25（来源估计）。类似《使命召唤》。AI 工具 / 引擎：未注明 · Three.js、WebGL2。
+- **⭐ 高星（[GitHub](https://github.com/mshumer/Claude-of-Duty) 3,549 ⭐，2026-12-11 核对）[Claude of Duty](https://ericspencer.us/Claude-of-Duty/)** — 受现代《使命召唤》第一人称射击启发，与 Vibe Slops II 是不同作品；程序化美术与音频，含机瞄、侧身和 AI。备注：源自 aviaryan/awesome-ai-games；开源地址见来源；上线时间约 2026-07-25（来源估计）。类似《使命召唤》。AI 工具 / 引擎：未注明 · Three.js、WebGL2。
   ![Claude of Duty 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/claude-of-duty.webp)
 - **[Astral War](https://astralwar.io/)** — 受《使命召唤：战争世界》启发的浏览器第一人称射击游戏，GPT-6 Astra Ultra 制作；多人房间、机器人、特长、手柄、语音聊天。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-04（来源估计）。类似《使命召唤：战争世界》。AI 工具 / 引擎：GPT-6 Astra Ultra · 未注明引擎。
   ![Astral War 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/astral-war.webp)
@@ -120,10 +123,11 @@
 - **[Tiny Skies](https://tinyskies.vercel.app/)** — 轻松的多人探索游戏，驾驶双翼飞机、魔毯或小船探索一个微型世界。备注：Vibe Jam 2026 最精致奖；也在 aviaryan/awesome-ai-games 合集中收录。AI 工具 / 引擎：Cursor · Three.js。
   ![Tiny Skies 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/tiny-skies.webp)
 - **[Utsuroi](https://utsuroi.billpwchan.art/)** — 漫步京都的一座宅院和庭院，从黎明前到夜晚，滚动就是时钟，太阳随着你穿过一个个房间而移动。AI 工具 / 引擎：Claude Code · Three.js。
-- **[World of ClaudeCraft](https://worldofclaudecraft.com/)** — 开源、经典风格的浏览器 MMORPG，九个职业，含任务、地牢、副本和 PvP；含可选的加密代币。AI 工具 / 引擎：Claude · Three.js。
+- **⭐ 高星（[GitHub](https://github.com/levy-street/world-of-claudecraft) 2,369 ⭐，2026-12-11 核对）[World of ClaudeCraft](https://worldofclaudecraft.com/)** — 开源、经典风格的浏览器 MMORPG，九个职业，含任务、地牢、副本和 PvP；含可选的加密代币。AI 工具 / 引擎：Claude · Three.js。
+  ![World of ClaudeCraft 截图](https://raw.githubusercontent.com/levy-street/world-of-claudecraft/main/docs/screenshots/title-screen.jpg)
 - **[Vesperfall](https://vesperfall.mengto.chatgpt.site)** — 受暗黑破坏神风格等距动作 RPG 启发，含镜头、视觉特效、音频、怪物和战斗，开源素材和技能。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-25（来源估计）。类似《暗黑破坏神》。AI 工具 / 引擎：未注明 · Three.js。
   ![Vesperfall 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/vesperfall.webp)
-- **[The Long Silence](https://longsilence.anshu.dev/)** — 受《星空 / 外层空间》风格太空探索启发，Three.js / WebGL2，无外部素材，可在飞船内行走、飞行和着陆，MIT 开源。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-27（来源估计）。类似《Outer Wilds》《星空》。AI 工具 / 引擎：未注明 · Three.js、WebGL2。
+- **⭐ 高星（[GitHub](https://github.com/achimala/TheLongSilence) 527 ⭐，2026-12-11 核对）[The Long Silence](https://longsilence.anshu.dev/)** — 受《星空 / 外层空间》风格太空探索启发，Three.js / WebGL2，无外部素材，可在飞船内行走、飞行和着陆，MIT 开源。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-27（来源估计）。类似《Outer Wilds》《星空》。AI 工具 / 引擎：未注明 · Three.js、WebGL2。
   ![The Long Silence 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/the-long-silence.webp)
 - **[Voidlight Depths](https://kevintngo.github.io/voidlight/)** — 等距太空地牢探索游戏，整个游戏只有一个 164kB 的 HTML 文件，所有模型、贴图和音效都由代码生成。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-11-26（来源估计）。AI 工具 / 引擎：Fable 5.2 · 未注明引擎。
   ![Voidlight Depths 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/voidlight-depths.webp)
