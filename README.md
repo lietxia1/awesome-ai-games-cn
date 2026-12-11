@@ -1,22 +1,6 @@
 # AI 制作的游戏合集 / Awesome AI-Built Games（中文版）
 
-> 收录标准：游戏的主要代码由 AI 编写（AI 编程助手、AI 编码 Agent 等），并且可以实际游玩；不是“讲 AI 的游戏”。本合集收录的游戏大多可以直接在浏览器里打开游玩，少数需要下载或在手机上游玩，见各条目说明。
-
-> 截图说明：35 款有来源提供的截图，其余游戏暂无公开截图，欢迎补充。截图均来自 aviaryan/awesome-ai-games，图片链接指向该仓库的 `images` 目录。
-
-- 整理日期：2026-12-11
-- 游戏总数：**144 款**（去重后）
-  - 动作射击：29 款
-  - 赛车载具：24 款
-  - 冒险开放世界：20 款
-  - 模拟策略：33 款
-  - 解谜文字问答：21 款
-  - 街机复古：17 款
-- 来源与致谢：
-  - [lappemic/awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games)：114 款，按动作射击、赛车载具、冒险开放世界、模拟策略、解谜文字问答、街机复古 6 类分组。
-  - [aviaryan/awesome-ai-games](https://github.com/aviaryan/awesome-ai-games)：35 款浏览器可玩的 AI 游戏，分经典重制 / 原创两类，附游戏截图。
-  - 两个来源重复 5 款，已去重，以 lappemic 的分类为准，并在简介里注明它也在 aviaryan 合集里。
-- 本合集的条目、链接、AI 工具 / 引擎、奖项均来自上述两个来源，未编造；未注明的信息写为“未注明”。
+本合集收录 144 款主要由 AI 编写代码、可直接游玩的游戏，大多点开链接就能在浏览器里玩，少数需下载或在手机上玩。每个条目都注明了可玩链接和 AI 工具 / 引擎，35 款配有截图。
 
 ## 目录
 
@@ -29,42 +13,48 @@
 - [附录：相关合集与生成器](#附录相关合集与生成器)
 - [贡献说明](#贡献说明)
 
+- 整理日期：2026-12-11
+- 游戏总数：**144 款**（去重后）：动作射击 29、赛车载具 24、冒险开放世界 20、模拟策略 33、解谜文字问答 21、街机复古 17
+- 截图：35 款有来源提供的截图，其余暂无公开截图，欢迎补充；截图来自 aviaryan/awesome-ai-games。
+- 来源：[lappemic/awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games) 114 款；[aviaryan/awesome-ai-games](https://github.com/aviaryan/awesome-ai-games) 35 款；重复 5 款已去重。
+- 条目、链接、AI 工具 / 引擎、奖项均来自上述来源，未编造；未注明的信息写为“未注明”。
+
 ## 动作射击
 
-- **[AI Bomber Game](https://bomberman-bice.vercel.app/)** — 炸弹人风格的 3D 竞技场，放炸弹清除木箱和敌人，可切换炸弹类型。AI 工具 / 引擎：未注明 · Three.js。
-- **[Bash Fighter](https://bashfighter.com/)** — 任天堂明星大乱斗风格的平台格斗游戏，最多 20 名玩家和机器人同场，把对手打下擂台，手机和桌面端都能玩；开源，由 AI Agent 端到端制作并运行。AI 工具 / 引擎：Claude · PixiJS。
+- **[AI Bomber Game](https://bomberman-bice.vercel.app/)** — 炸弹人风格的 3D 竞技场，放炸弹清除木箱和敌人，可切换炸弹类型。类似《炸弹人》。AI 工具 / 引擎：未注明 · Three.js。
+- **[Bash Fighter](https://bashfighter.com/)** — 任天堂明星大乱斗风格的平台格斗游戏，最多 20 名玩家和机器人同场，把对手打下擂台，手机和桌面端都能玩；开源，由 AI Agent 端到端制作并运行。类似《任天堂明星大乱斗》。AI 工具 / 引擎：Claude · PixiJS。
 - **[ClaudeSpace](https://ladegeraet.github.io/claudespace/)** — 俯视角太空射击游戏，用护盾和冲击波对抗小行星和敌舰。AI 工具 / 引擎：未注明 · Phaser。
 - **[Cookiesaner](https://cookiesaner.itch.io/demo)** — 类幸存者弹幕游戏，主角是作者的狗，会自动发射 ćevapi（巴尔干烤肉卷），吃巴尔干食物长大，经历五个“肚子阶段”，吃饱后在尸潮中滚动前进；免费浏览器试玩。AI 工具 / 引擎：未注明 · Godot。
-- **[DOOMscroll](https://gisnep.com/doomscroll/)** — 毁灭战士风格的射击游戏，全程只用滚动操作，游戏内的牌匾上是真实新闻标题。AI 工具 / 引擎：GPT-5 · HTML5 Canvas。
+- **[DOOMscroll](https://gisnep.com/doomscroll/)** — 毁灭战士风格的射击游戏，全程只用滚动操作，游戏内的牌匾上是真实新闻标题。类似《毁灭战士》。AI 工具 / 引擎：GPT-5 · HTML5 Canvas。
 - **[Dyson Defender](https://dyson-defender.vercel.app/)** — 围绕戴森球飞行，击落一波波外星飞船，别让它们靠近戴森球。AI 工具 / 引擎：Cursor、Claude、Grok、gptme · Three.js。
 - **[Eyrie](https://playeyrie.com/)** — 随进随玩的合作波次 Roguelike 游戏，捕捉精灵、供奉神龛、对抗方尖碑。备注：Vibe Jam 2026 最具氛围奖。AI 工具 / 引擎：未注明 · Three.js。
-- **[FragByte](https://www.fragbyte.fun/)** — 受《无畏契约》启发的竞技场射击游戏，对抗一波波敌人，可用武士刀格挡和抓钩。AI 工具 / 引擎：未注明 · Three.js。
+- **[FragByte](https://www.fragbyte.fun/)** — 受《无畏契约》启发的竞技场射击游戏，对抗一波波敌人，可用武士刀格挡和抓钩。类似《无畏契约》。AI 工具 / 引擎：未注明 · Three.js。
 - **[KÖTTBULLAR METAL](https://kottbullar-metal.vercel.app/)** — 在金属乐 mosh pit 里生存 15 分钟，死亡金属歌词全是宜家产品名。备注：Vibe Jam 2026 最搞笑游戏奖。AI 工具 / 引擎：未注明 · HTML5 Canvas。
-- **[Null Range](https://nullrange.com/)** — 多人第一人称太空狗斗，受《精英：危险》启发，带声呐、加速和激光。备注：Vibe Jam 2026 最佳美术指导奖。AI 工具 / 引擎：Cursor · Three.js。
+- **[Null Range](https://nullrange.com/)** — 多人第一人称太空狗斗，受《精英：危险》启发，带声呐、加速和激光。备注：Vibe Jam 2026 最佳美术指导奖。类似《精英：危险》。AI 工具 / 引擎：Cursor · Three.js。
 - **[Quasar Saz](https://github.com/cleak/quasar-saz/releases/tag/v1.1)** — 六关动作游戏，含 Boss 战，Boss 战由 Claude Code 根据一只狗随机敲出的按键设计。AI 工具 / 引擎：Claude Code · Godot。
 - **[Ram Man: Half Goat, Half God](https://azreal-the-fallen.itch.io/ram-man)** — 在雨夜霓虹城市里扮演半羊半神，扔汽车、扔敌人，在 Neon Row 的四个街区寻找秘密补给。AI 工具 / 引擎：Claude · Three.js、cannon-es。
 - **[Rose & Blade](https://danielv8.itch.io/rose-and-blade)** — 物理剑斗游戏，每位骑士都是活跃的布娃娃物理体，用鼠标挥剑，可单人、合作或最多 16 人点对点对战。AI 工具 / 引擎：Claude Code · Three.js、Rapier。
 - **[Spirit Call](https://spirit-call.typeonce.dev/)** — 手机端俯视角动作游戏，在三个元素精灵之间切换，进行四分钟的战斗，躲避攻击并触发元素爆发。AI 工具 / 引擎：Claude Code、Codex · Three.js。
 - **[Swingers](https://swing.offmylawn.com/)** — 和朋友一起在城市里荡秋千，比拼谁对关键基础设施造成的破坏更大。备注：Vibe Jam 2026 最离谱奖。AI 工具 / 引擎：未注明 · Three.js。
 - **[Tanks AI](https://tanksai.com/)** — 俯视角坦克战，在 tile 地形上作战，消灭敌方坦克并收集道具。AI 工具 / 引擎：未注明 · HTML5 Canvas。
-- **[Three.js Quake](https://mrdoob.github.io/three-quake/)** — 《雷神之锤》共享版第一章移植到浏览器，由 Three.js 的作者制作。备注：也在 aviaryan/awesome-ai-games 合集中收录。AI 工具 / 引擎：Claude · Three.js。
+- **[Three.js Quake](https://mrdoob.github.io/three-quake/)** — 《雷神之锤》共享版第一章移植到浏览器，由 Three.js 的作者制作。备注：也在 aviaryan/awesome-ai-games 合集中收录。类似《雷神之锤》。AI 工具 / 引擎：Claude · Three.js。
   ![Three.js Quake 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/threejs-quake.webp)
 - **[Undersphere](https://playundersphere.com/)** — 多人第一人称射击游戏，战场在一个球形世界的内侧，重力不断变化。备注：Vibe Jam 2026 最独特概念奖。AI 工具 / 引擎：未注明 · Three.js。
-- **[Claude of Duty: Vibe Slops II](https://vibeslops.luckeysystems.com/)** — 受《使命召唤：黑色行动 2》启发的 Three.js 第一人称射击游戏，含黑色行动 2 地图导出、枪战和多人模式流程。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-02（来源估计）。AI 工具 / 引擎：未注明 · Three.js。
+- **[Claude of Duty: Vibe Slops II](https://vibeslops.luckeysystems.com/)** — 受《使命召唤：黑色行动 2》启发的 Three.js 第一人称射击游戏，含黑色行动 2 地图导出、枪战和多人模式流程。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-02（来源估计）。类似《使命召唤：黑色行动 2》。AI 工具 / 引擎：未注明 · Three.js。
   ![Claude of Duty: Vibe Slops II 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/vibe-slops-ii.webp)
-- **[Modern Claudefare](https://www.modernclaudefare.com/)** — 受《使命召唤 / 现代战争》多人模式启发，含 Rust、Nuketown、Highrise、Terminal 等地图；有机器人和最多 4 人多人对战（含语音），团队死斗 / 自由混战模式，程序化武器，支持手柄，面向桌面端。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-08-03（来源估计）。AI 工具 / 引擎：未注明 · Three.js。
+- **[Modern Claudefare](https://www.modernclaudefare.com/)** — 受《使命召唤 / 现代战争》多人模式启发，含 Rust、Nuketown、Highrise、Terminal 等地图；有机器人和最多 4 人多人对战（含语音），团队死斗 / 自由混战模式，程序化武器，支持手柄，面向桌面端。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-08-03（来源估计）。类似《使命召唤：现代战争》。AI 工具 / 引擎：未注明 · Three.js。
   ![Modern Claudefare 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/modern-claudefare.webp)
-- **[Claude of Duty](https://ericspencer.us/Claude-of-Duty/)** — 受现代《使命召唤》第一人称射击启发，与 Vibe Slops II 是不同作品；程序化美术与音频，含机瞄、侧身和 AI。备注：源自 aviaryan/awesome-ai-games；开源地址见来源；上线时间约 2026-07-25（来源估计）。AI 工具 / 引擎：未注明 · Three.js、WebGL2。
+- **[Claude of Duty](https://ericspencer.us/Claude-of-Duty/)** — 受现代《使命召唤》第一人称射击启发，与 Vibe Slops II 是不同作品；程序化美术与音频，含机瞄、侧身和 AI。备注：源自 aviaryan/awesome-ai-games；开源地址见来源；上线时间约 2026-07-25（来源估计）。类似《使命召唤》。AI 工具 / 引擎：未注明 · Three.js、WebGL2。
   ![Claude of Duty 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/claude-of-duty.webp)
-- **[Astral War](https://astralwar.io/)** — 受《使命召唤：战争世界》启发的浏览器第一人称射击游戏，GPT-6 Astra Ultra 制作；多人房间、机器人、特长、手柄、语音聊天。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-04（来源估计）。AI 工具 / 引擎：GPT-6 Astra Ultra · 未注明引擎。
+- **[Astral War](https://astralwar.io/)** — 受《使命召唤：战争世界》启发的浏览器第一人称射击游戏，GPT-6 Astra Ultra 制作；多人房间、机器人、特长、手柄、语音聊天。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-04（来源估计）。类似《使命召唤：战争世界》。AI 工具 / 引擎：GPT-6 Astra Ultra · 未注明引擎。
   ![Astral War 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/astral-war.webp)
-- **[Three.js Descent](https://mrdoob.github.io/three-descent/)** — 受《Descent》启发的 Three.js 六自由度第一人称射击移植版，含共享版第一章。备注：源自 aviaryan/awesome-ai-games；开源地址见来源；上线时间约 2026-02-05（来源估计）。AI 工具 / 引擎：未注明 · Three.js。
+- **[Three.js Descent](https://mrdoob.github.io/three-descent/)** — 受《Descent》启发的 Three.js 六自由度第一人称射击移植版，含共享版第一章。备注：源自 aviaryan/awesome-ai-games；开源地址见来源；上线时间约 2026-02-05（来源估计）。类似《Descent》。AI 工具 / 引擎：未注明 · Three.js。
   ![Three.js Descent 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/threejs-descent.webp)
-- **[CSJS](https://csjs.live)** — 受《反恐精英》启发，浏览器里的《反恐精英 1.6》，通过 Xash3D 和 WebAssembly 实现；有实时多人服务器（Dust2、Inferno、Office、Surf、僵尸模式），无需账号。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-10-07（来源估计）。AI 工具 / 引擎：未注明。
+- **[CSJS](https://csjs.live)** — 受《反恐精英》启发，浏览器里的《反恐精英 1.6》，通过 Xash3D 和 WebAssembly 实现；有实时多人服务器（Dust2、Inferno、Office、Surf、僵尸模式），无需账号。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-10-07（来源估计）。类似《反恐精英》。AI 工具 / 引擎：未注明。
   ![CSJS 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/csjs.webp)
-- **[Super Smash Royale](https://smashroyale.io)** — 受《任天堂明星大乱斗 Melee / Brawl》风格的大逃杀格斗启发，浏览器大逃杀，45 名角色，单人加多人，支持手柄。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-11（来源估计）。AI 工具 / 引擎：GPT-6 Astra · Three.js。
+- **[Super Smash Royale](https://smashroyale.io)** — 受《任天堂明星大乱斗 Melee / Brawl》风格的大逃杀格斗启发，浏览器大逃杀，45 名角色，单人加多人，支持手柄。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-11（来源估计）。类似《任天堂明星大乱斗》。AI 工具 / 引擎：GPT-6 Astra · Three.js。
   ![Super Smash Royale 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/super-smash-royale.webp)
-- **[Goku: Four-Star Road](https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8)** — 受《龙珠》（红缎带军团篇）启发的浏览器 3D 动作游戏，闯过肌肉塔，对战梅塔利特军曹、忍者紫和人造人 8 号，可用如意棒、飞踢和龟派气功。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-11-15（来源估计）。AI 工具 / 引擎：Fable 5.2 · Three.js、Crayon。
+- **[Goku: Four-Star Road](https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8)** — 受《龙珠》（红缎带军团篇）启发的浏览器 3D 动作游戏，闯过肌肉塔，对战梅塔利特军曹、忍者紫和人造人 8 号，可用如意棒、飞踢和龟派气功。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-11-15（来源估计）。致敬《龙珠》。AI 工具 / 引擎：Fable 5.2 · Three.js、Crayon。
   ![Goku: Four-Star Road 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/goku-four-star-road.webp)
 - **[Doodle District](https://doodleshooter.vercel.app/)** — 原创浏览器射击游戏，又名 Doodle Shooter，Three.js 涂鸦 / 素描风格射击，可在浏览器里玩。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-04（来源估计）。AI 工具 / 引擎：未注明 · Three.js。
   ![Doodle District 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/doodle-district.webp)
@@ -80,33 +70,33 @@
 - **[Fanto's Mega-Mart](https://fantos-megamart.vercel.app/)** — 多人购物竞速，在闹鬼超市里以火箭般的速度冲刺，带幽灵回放。备注：Vibe Jam 2026 第二名。AI 工具 / 引擎：Codex · Three.js。
 - **[Flight Simulator 2025](https://fly.pieter.com/)** — 多人飞行模拟器，起飞后飞越共享世界，还能和其他玩家空战。备注：也在 aviaryan/awesome-ai-games 合集中收录。AI 工具 / 引擎：Cursor、Grok 3 · Three.js。
   ![Flight Simulator 2025 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/flight-simulator-2025.webp)
-- **[Formula Minus One](https://fm1.moises.cloud/)** — 受 F-Zero 和 Wipeout 启发的未来竞速游戏，用 WebGPU 渲染。AI 工具 / 引擎：Codex、Claude · Three.js。
+- **[Formula Minus One](https://fm1.moises.cloud/)** — 受 F-Zero 和 Wipeout 启发的未来竞速游戏，用 WebGPU 渲染。类似《F-Zero》《反重力赛车》。AI 工具 / 引擎：Codex、Claude · Three.js。
 - **[FULL SEND](https://fullsend.game/)** — 即开即玩的赛车游戏，场景来自 OpenStreetMap，含在线多人对战和单圈排行榜。备注：Vibe Jam 2026 最多传送门转移奖。AI 工具 / 引擎：Cursor、Claude · HTML5 Canvas。
 - **[Kart Rush](https://stevkazt.github.io/kart-rush/)** — 卡通卡丁车竞速，在手机浏览器里对抗五名对手，七条赛道，含道具、漂移和大奖赛，模型、贴图和音效全部由代码生成。AI 工具 / 引擎：Claude Code · Three.js、cannon-es。
 - **[Lift & Coast](https://lift-and-coast.vercel.app/)** — 按 2026 年规则驾驶一级方程式赛车，在真实赛道上跑完整场比赛周末，管理轮胎、ERS 和天气。AI 工具 / 引擎：未注明 · Three.js。
 - **[Mars Landing Simulator](https://marslanding.vercel.app/)** — 在火星基地之间驾驶火箭，管理燃料、倾斜和风力，安全着陆。AI 工具 / 引擎：未注明 · Three.js。
 - **[Neon Zenith](https://zenith.billpwchan.art/)** — 驾驶悬浮车冲出雨夜市场，穿越有 9,373 栋建筑的霓虹九龙，挑战奖牌计时赛，寻找隐藏的数据碎片。AI 工具 / 引擎：Claude Code · Three.js。
 - **[OpenAero DFW](https://mutaafaziz.com/openaero/)** — 驾驶波音 737-800、塞斯纳 172S 或 F-16C，飞越达拉斯-沃斯堡地区的真实卫星影像，按当日 METAR 天气飞行，每次着陆都会评分。AI 工具 / 引擎：Claude Code · Three.js。
-- **[Swervle](https://swervle.com/)** — Wordle 风格的赛车游戏，每天生成一条新的 90 秒程序化路线。AI 工具 / 引擎：GPT-5.6、Claude Opus 5 · Three.js。
-- **[The Great Taxi Assignment](https://great-taxi-assignment.netlify.app/)** — GTA 风格的出租车游戏，在限时内开车穿越 3D 城市接送乘客。备注：Vibe Jam 2025 冠军。AI 工具 / 引擎：Cursor、Claude 3.7 Sonnet · Three.js。
+- **[Swervle](https://swervle.com/)** — Wordle 风格的赛车游戏，每天生成一条新的 90 秒程序化路线。类似《Wordle》。AI 工具 / 引擎：GPT-5.6、Claude Opus 5 · Three.js。
+- **[The Great Taxi Assignment](https://great-taxi-assignment.netlify.app/)** — GTA 风格的出租车游戏，在限时内开车穿越 3D 城市接送乘客。备注：Vibe Jam 2025 冠军。类似《侠盗猎车手》。AI 工具 / 引擎：Cursor、Claude 3.7 Sonnet · Three.js。
 - **[Turbo Rumble](https://turborumble.rastwork.pl/)** — 派对赛车游戏，2–8 名玩家在三条 3D 赛道上漂移、互相开火，可用键盘、机器人或手机当手柄。AI 工具 / 引擎：Codex · Three.js、Rapier。
 - **[VibeSail](https://vibesail.com/)** — 多人帆船模拟器，根据风向调整船帆，每日竞速，探索岛屿。备注：也在 aviaryan/awesome-ai-games 合集中收录。AI 工具 / 引擎：Cursor、Claude 3.7 Sonnet · Three.js。
   ![VibeSail 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/vibesail.webp)
-- **[Hop.Earth](https://hop.earth/)** — 受《极品飞车》× Google 地图启发，Three.js / WebGL，含 OSM 道路和地形、跳伞空降、叫车、多人竞速。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-08-03（来源估计）。AI 工具 / 引擎：未注明 · Three.js、WebGL。
+- **[Hop.Earth](https://hop.earth/)** — 受《极品飞车》× Google 地图启发，Three.js / WebGL，含 OSM 道路和地形、跳伞空降、叫车、多人竞速。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-08-03（来源估计）。类似《极品飞车》。AI 工具 / 引擎：未注明 · Three.js、WebGL。
   ![Hop.Earth 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/hop-earth.webp)
-- **[APEX / Coast Run](https://apex-coast-run.mindblown.ai)** — 受《极品飞车》启发的海岸街机赛车，含手机 / 桌面性能模式。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-07（来源估计）。AI 工具 / 引擎：未注明。
+- **[APEX / Coast Run](https://apex-coast-run.mindblown.ai)** — 受《极品飞车》启发的海岸街机赛车，含手机 / 桌面性能模式。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-07（来源估计）。类似《极品飞车》。AI 工具 / 引擎：未注明。
   ![APEX / Coast Run 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/apex-coast-run.webp)
-- **[Storm Race](https://storm-race.vercel.app)** — 受《四驱兄弟 Let's & Go!!》（迷你四驱 / 童年赛车）启发的浏览器 3D 赛车，可选、可改装车辆，含赛道和竞速 HUD。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-06（来源估计）。AI 工具 / 引擎：GPT-6 Astra · Three.js。
+- **[Storm Race](https://storm-race.vercel.app)** — 受《四驱兄弟 Let's & Go!!》（迷你四驱 / 童年赛车）启发的浏览器 3D 赛车，可选、可改装车辆，含赛道和竞速 HUD。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-06（来源估计）。致敬《四驱兄弟 Let's & Go!!》。AI 工具 / 引擎：GPT-6 Astra · Three.js。
   ![Storm Race 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/storm-race.webp)
-- **[Rocket Arena](https://rl-opus5.vercel.app/)** — 受《火箭联盟》启发的浏览器游戏，Three.js 加 Rapier 物理，含机器人、手柄、Cloudflare Worker 多人模式。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-24（来源估计）。AI 工具 / 引擎：未注明 · Three.js、Rapier。
+- **[Rocket Arena](https://rl-opus5.vercel.app/)** — 受《火箭联盟》启发的浏览器游戏，Three.js 加 Rapier 物理，含机器人、手柄、Cloudflare Worker 多人模式。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-24（来源估计）。类似《火箭联盟》。AI 工具 / 引擎：未注明 · Three.js、Rapier。
   ![Rocket Arena 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/rocket-arena.webp)
-- **[Kart Royale](https://racing.ryancampbell.com/)** — 受《马里奥赛车》启发的浏览器卡丁车竞速，Opus 5 制作，含操作、视角、手机端和性能设置。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-28（来源估计）。AI 工具 / 引擎：Opus 5 · 未注明引擎。
+- **[Kart Royale](https://racing.ryancampbell.com/)** — 受《马里奥赛车》启发的浏览器卡丁车竞速，Opus 5 制作，含操作、视角、手机端和性能设置。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-28（来源估计）。类似《马里奥赛车》。AI 工具 / 引擎：Opus 5 · 未注明引擎。
   ![Kart Royale 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/kart-royale.webp)
 - **[Cycle](https://cycle.ui8.dev)** — 原创风格化 3D 自行车骑行游戏，城市骑行。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-07（来源估计）。AI 工具 / 引擎：Forge、GPT-6 Astra · Three.js。
   ![Cycle 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/cycle.webp)
 - **[NFTURBO](https://nfturbo.polaris.city/)** — 原创 3D 街机卡丁车竞速，免费浏览器游玩。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-18（来源估计）。AI 工具 / 引擎：Codex、Claude · 未注明引擎。
   ![NFTURBO 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/nfturbo.webp)
-- **[Tesla Roadster League](https://ragingbot.app/roadster)** — 原创特斯拉 Roadster 特技驾驶游戏，含多人模式；含特技公园、计时挑战、《火箭联盟》风格模式和汽车展厅。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-10-16（来源估计）。AI 工具 / 引擎：Opus 5.5 · Three.js、Rapier。
+- **[Tesla Roadster League](https://ragingbot.app/roadster)** — 原创特斯拉 Roadster 特技驾驶游戏，含多人模式；含特技公园、计时挑战、《火箭联盟》风格模式和汽车展厅。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-10-16（来源估计）。类似《火箭联盟》（特技模式）。AI 工具 / 引擎：Opus 5.5 · Three.js、Rapier。
   ![Tesla Roadster League 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/tesla-roadster-league.webp)
 - **[Lost Marbles](https://meticulai.com/games/lost-marbles/)** — 原创 50 颗弹珠大逃杀竞速，沿着积木赛道一路向下，含在线房间和道具。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-10-17（来源估计）。AI 工具 / 引擎：Claude · Three.js。
   ![Lost Marbles 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/lost-marbles.webp)
@@ -131,9 +121,9 @@
   ![Tiny Skies 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/tiny-skies.webp)
 - **[Utsuroi](https://utsuroi.billpwchan.art/)** — 漫步京都的一座宅院和庭院，从黎明前到夜晚，滚动就是时钟，太阳随着你穿过一个个房间而移动。AI 工具 / 引擎：Claude Code · Three.js。
 - **[World of ClaudeCraft](https://worldofclaudecraft.com/)** — 开源、经典风格的浏览器 MMORPG，九个职业，含任务、地牢、副本和 PvP；含可选的加密代币。AI 工具 / 引擎：Claude · Three.js。
-- **[Vesperfall](https://vesperfall.mengto.chatgpt.site)** — 受暗黑破坏神风格等距动作 RPG 启发，含镜头、视觉特效、音频、怪物和战斗，开源素材和技能。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-25（来源估计）。AI 工具 / 引擎：未注明 · Three.js。
+- **[Vesperfall](https://vesperfall.mengto.chatgpt.site)** — 受暗黑破坏神风格等距动作 RPG 启发，含镜头、视觉特效、音频、怪物和战斗，开源素材和技能。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-25（来源估计）。类似《暗黑破坏神》。AI 工具 / 引擎：未注明 · Three.js。
   ![Vesperfall 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/vesperfall.webp)
-- **[The Long Silence](https://longsilence.anshu.dev/)** — 受《星空 / 外层空间》风格太空探索启发，Three.js / WebGL2，无外部素材，可在飞船内行走、飞行和着陆，MIT 开源。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-27（来源估计）。AI 工具 / 引擎：未注明 · Three.js、WebGL2。
+- **[The Long Silence](https://longsilence.anshu.dev/)** — 受《星空 / 外层空间》风格太空探索启发，Three.js / WebGL2，无外部素材，可在飞船内行走、飞行和着陆，MIT 开源。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-27（来源估计）。类似《Outer Wilds》《星空》。AI 工具 / 引擎：未注明 · Three.js、WebGL2。
   ![The Long Silence 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/the-long-silence.webp)
 - **[Voidlight Depths](https://kevintngo.github.io/voidlight/)** — 等距太空地牢探索游戏，整个游戏只有一个 164kB 的 HTML 文件，所有模型、贴图和音效都由代码生成。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-11-26（来源估计）。AI 工具 / 引擎：Fable 5.2 · 未注明引擎。
   ![Voidlight Depths 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/voidlight-depths.webp)
@@ -142,8 +132,8 @@
 
 - **[2 Minute Drill Game](https://2minutedrillgame.app/)** — 在真实的 NFL 比赛末段指挥每一次进攻，每次叫战术都会按获胜概率打分，对照最优选择和真实主教练的选择。AI 工具 / 引擎：Claude Code · Next.js。
 - **[A Guilda](https://labiel1.itch.io/a-guilda)** — 经营一个濒临倒闭的奇幻公会，决定派谁出任务，英雄之间的羁绊、伤疤和选择会改变故事；可下载 Windows 或 Android 版。AI 工具 / 引擎：未注明 · Godot。
-- **[AI Axis & Allies](https://hayneian000.github.io/axis-allies-ai/)** — 《轴心与同盟》风格策略游戏，可在 1942 年世界地图或更小的美国自由混战地图上游玩，支持热座对战或对阵会谈判、会撕毁协议的 LLM 将军。AI 工具 / 引擎：Muse · TypeScript、Vite。
-- **[AI2U - Guns & Girlfriends](https://helixngc7293.itch.io/gandg)** — 《红色警戒》风格策略游戏，含基地建设、核弹和三个敌对派系。备注：AI Browser Game Jam 4 亚军。AI 工具 / 引擎：Claude Code、Gemini · Three.js。
+- **[AI Axis & Allies](https://hayneian000.github.io/axis-allies-ai/)** — 《轴心与同盟》风格策略游戏，可在 1942 年世界地图或更小的美国自由混战地图上游玩，支持热座对战或对阵会谈判、会撕毁协议的 LLM 将军。类似《轴心与同盟》。AI 工具 / 引擎：Muse · TypeScript、Vite。
+- **[AI2U - Guns & Girlfriends](https://helixngc7293.itch.io/gandg)** — 《红色警戒》风格策略游戏，含基地建设、核弹和三个敌对派系。备注：AI Browser Game Jam 4 亚军。类似《红色警戒》。AI 工具 / 引擎：Claude Code、Gemini · Three.js。
 - **[Almost Surgery](https://almostsurgery.ragim.dev/)** — 黑色幽默手术模拟器，锯、切、电击病人来赚钱。备注：Vibe Jam 2026 最诅咒奖。AI 工具 / 引擎：未注明 · Godot。
 - **[Cream's Cozy Cottage](https://creamcozycottage.itch.io/creams-cozy-cottage)** — 合并相同材料制作点心、床和玩具，照顾猫咪 Cream，itch.io 上有免费浏览器试玩。AI 工具 / 引擎：Codex · Godot。
 - **[Dou Dizhu](https://doudizhu.pocketplay.win/)** — 中国三人纸牌游戏斗地主：叫牌当地主，然后两名农民联手对抗地主，含电脑玩家、随机在线牌桌或用房间码和朋友玩。AI 工具 / 引擎：Claude Code · 未注明引擎。
@@ -171,7 +161,7 @@
 - **[Vector Tango](https://www.vector-tango.com/play/)** — 3D 空中交通管制模拟器，引导飞机穿越繁忙空域。备注：Vibe Jam 2025 第三名。AI 工具 / 引擎：未注明 · Three.js。
 - **[VybeCiv](https://vaigames.com/vybeciv/)** — 回合制 4X 游戏，在地球上建造城市，直到地球变成太阳系的一块 tile，太阳系变成银河系的一块 tile。AI 工具 / 引擎：Claude Code · PixiJS。
 - **[VybeNomad](https://vaigames.com/vybenomad/)** — 轻松的人生模拟器，接远程零工、做副业 App、在九个城市之间旅行，目标是赚到 10,000 美元且不 burnout。AI 工具 / 引擎：Claude Code · Three.js。
-- **[Starfall](https://e01.ai/starfall/)** — 受《家园》风格太空即时战略启发，宇宙尺度的 Three.js 浏览器即时战略游戏。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-27（来源估计）。AI 工具 / 引擎：未注明 · Three.js。
+- **[Starfall](https://e01.ai/starfall/)** — 受《家园》风格太空即时战略启发，宇宙尺度的 Three.js 浏览器即时战略游戏。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-27（来源估计）。类似《家园》。AI 工具 / 引擎：未注明 · Three.js。
   ![Starfall 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/starfall.webp)
 - **[Alder Valley Rail Atelier](https://alder-valley-rail-atelier.nickfromlater.chatgpt.site)** — 原创模型铁路模拟器，可互动的布局，无外部素材。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-08（来源估计）。AI 工具 / 引擎：Astra · Three.js。
   ![Alder Valley Rail Atelier 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/alder-valley-rail-atelier.webp)
@@ -181,7 +171,7 @@
 ## 解谜文字问答
 
 - **[20-0](https://www.20-0.com/)** — 从随机的球队年代中挑选史上最佳 NFL 阵容，冲击完美赛季。AI 工具 / 引擎：Claude、Kimi · 未注明引擎。
-- **[3D Tetris](https://3d-tetris-platforms.lovable.app/)** — 在浮动平台上堆叠 3D 俄罗斯方块，填满整层即可消除。AI 工具 / 引擎：Lovable · Three.js。
+- **[3D Tetris](https://3d-tetris-platforms.lovable.app/)** — 在浮动平台上堆叠 3D 俄罗斯方块，填满整层即可消除。类似《俄罗斯方块》。AI 工具 / 引擎：Lovable · Three.js。
 - **[After Hours: The Call from Room 214](https://tandemcasebook.itch.io/after-hours-room-214)** — 双人悬疑游戏，两名玩家在各自屏幕上看到不同线索，需要互相沟通，追踪一通来自没有电话的房间的来电；第一章免费。AI 工具 / 引擎：Codex · Three.js。
 - **[EraGuessr](https://eraguessr.ai/play/daily)** — 猜一张历史写实场景发生的时间和地点，每天更新一个新场景。AI 工具 / 引擎：Claude Code、Codex · 未注明引擎。
 - **[GeoSports](https://geosports.app/)** — 每日体育地理问答，在地图上标出五道 trivia 题目背后的地点。AI 工具 / 引擎：Claude · 未注明引擎。
@@ -196,7 +186,7 @@
 - **[Suika Game](https://suika.live/)** — 在物理罐子里掉落、合并水果，长出越来越大的水果，含排行榜。AI 工具 / 引擎：Cursor、Claude · Matter.js。
 - **[Tic-Tac Cricket](https://tictaccricket.netlify.app/)** — 掷骰子获得板球得分，把得分放在 3×4 网格上，连成三条线可获得奖励分。AI 工具 / 引擎：未注明。
 - **[Type Battles](https://www.typebattles.com/)** — 打字游戏，含连击、护盾、十个关卡、最终 Boss 和每日挑战。AI 工具 / 引擎：未注明。
-- **[WenWare](https://wen-ware.com/)** — 穿越时空的 GeoGuessr，探索 360° 历史场景，同时猜地点和年份。备注：Vibe Jam 2026 第三名和最多游玩奖。AI 工具 / 引擎：Codex · Three.js。
+- **[WenWare](https://wen-ware.com/)** — 穿越时空的 GeoGuessr，探索 360° 历史场景，同时猜地点和年份。备注：Vibe Jam 2026 第三名和最多游玩奖。类似《GeoGuessr》。AI 工具 / 引擎：Codex · Three.js。
 - **[Wildlife](https://wildlife-game.netlify.app/)** — 在 25 回合内点击成组的同色方块，组越大得分越高。AI 工具 / 引擎：未注明。
 - **[Word God](https://www.experimentswithai.com/word-god-mindfulness-game.html)** — 从原始概念开始组合词语，解锁新词，发展出一个宇宙。AI 工具 / 引擎：未注明。
 - **[Word Spies](https://wordspies.com/)** — 类似《行动代号》的词语游戏，任何座位都可以是真人或 LLM，给出或猜测一个词的线索，与模型合作或对抗，每条线索都会按 0–100 打分。AI 工具 / 引擎：Claude Code · React。
@@ -206,20 +196,20 @@
 ## 街机复古
 
 - **[AI WORMS](https://seymour8glass.itch.io/ai-worms)** — 点击那些附身在烤面包机、电视和割草机上的发光眼睛虫子，别让它们钻走，穿越十一个世界，最后在云端打 Boss。AI 工具 / 引擎：Claude · HTML5 Canvas。
-- **[Asteroid Assault](https://asteroid-ep9.pages.dev/)** — 《小行星》重制版，旋转、推进、射击岩石，收集道具，冲击全球排行榜。AI 工具 / 引擎：未注明 · HTML5 Canvas。
+- **[Asteroid Assault](https://asteroid-ep9.pages.dev/)** — 《小行星》重制版，旋转、推进、射击岩石，收集道具，冲击全球排行榜。类似《小行星》。AI 工具 / 引擎：未注明 · HTML5 Canvas。
 - **[BeetleJump](https://beetlejump.com/)** — 多人平台竞速，爬到顶端成为王者。备注：Vibe Jam 2026 摔手柄奖。AI 工具 / 引擎：未注明 · Three.js。
 - **[Deepmine](https://yjin94606-art.github.io/deepmine/)** — 像素风钻探游戏，向下挖掘一段 AI 项目的历史，挖出埋在其中的肖像、录音和文档。AI 工具 / 引擎：Codex · HTML5 Canvas。
-- **[Flappi Bird](https://flappi-bird.vercel.app/)** — 3D 版 Flappy Bird，含程序化障碍、蜂群、连击和道具。AI 工具 / 引擎：Cursor、Claude、Grok · Three.js。
+- **[Flappi Bird](https://flappi-bird.vercel.app/)** — 3D 版 Flappy Bird，含程序化障碍、蜂群、连击和道具。类似《Flappy Bird》。AI 工具 / 引擎：Cursor、Claude、Grok · Three.js。
 - **[Gravity](https://gravity.hertzmc.com/)** — 把一颗长着眼睛的小行星从小石子养成黑洞，吃掉更小的太空岩石，共六关含 Boss 战，另有无尽模式，手机和桌面端都能玩。AI 工具 / 引擎：Claude Code · HTML5 Canvas。
-- **[Ophidian](https://ophidian.vercel.app/)** — 极简贪吃蛇，手机端有屏幕方向键。AI 工具 / 引擎：Claude · PixiJS。
+- **[Ophidian](https://ophidian.vercel.app/)** — 极简贪吃蛇，手机端有屏幕方向键。类似《贪吃蛇》。AI 工具 / 引擎：Claude · PixiJS。
 - **[Oyster Arcade](https://arcade.oyster.to/)** — CRT 风格街机柜，含四款游戏，包括 Invaders 和 Carrier Defense，共享排行榜。AI 工具 / 引擎：Claude Code · HTML5 Canvas。
 - **[Pocket Salvage](https://pocket-salvage.web.app/)** — 开着摇摆的吊车，在磁铁和爪子之间切换，在倒计时结束前把废品分进不同的箱子，经历五个天气关卡。AI 工具 / 引擎：Claude、Codex · Godot。
-- **[Pong Arcade](https://pong-game-omega.vercel.app/)** — 复古乒乓球游戏，对战电脑或本地第二名玩家，手机端支持触控。AI 工具 / 引擎：未注明 · HTML5 Canvas。
+- **[Pong Arcade](https://pong-game-omega.vercel.app/)** — 复古乒乓球游戏，对战电脑或本地第二名玩家，手机端支持触控。类似《Pong》。AI 工具 / 引擎：未注明 · HTML5 Canvas。
 - **[Second Tail](https://para1992.itch.io/second-tail)** — 平台游戏，引导两只宠物鼠穿过寒冷的城市回家，在空中切换：一只鼠可以二段跳，另一只可以冲撞。AI 工具 / 引擎：Claude Code、Codex · Unity。
-- **[Space Defenders](https://jasonleow.com/space-defenders/)** — 太空侵略者风格射击游戏，由一句话提示词生成。AI 工具 / 引擎：Claude 3.7 Sonnet · HTML5 Canvas。
-- **[Super Jumper](https://super-jumper-game.web.app/)** — 马里奥风格平台游戏，含物理跳跃、敌人、加速道具和终点线。AI 工具 / 引擎：未注明 · Matter.js。
+- **[Space Defenders](https://jasonleow.com/space-defenders/)** — 太空侵略者风格射击游戏，由一句话提示词生成。类似《太空侵略者》。AI 工具 / 引擎：Claude 3.7 Sonnet · HTML5 Canvas。
+- **[Super Jumper](https://super-jumper-game.web.app/)** — 马里奥风格平台游戏，含物理跳跃、敌人、加速道具和终点线。类似《超级马里奥》。AI 工具 / 引擎：未注明 · Matter.js。
 - **[Worrrrld!](https://www.worrrrld.com/)** — 玩一局 30 秒小游戏，然后发链接给朋友玩完全相同的一局，得分高者获胜。AI 工具 / 引擎：Claude Code · Next.js。
-- **[Tennis](https://tennis.sixfingerpunch.com/)** — 受 Pong 启发，从经典 Pong 开始，逐渐升级为过场动画和更狂野的 4D 玩法。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-11-11（来源估计）。AI 工具 / 引擎：Fable 5.2 · 未注明引擎。
+- **[Tennis](https://tennis.sixfingerpunch.com/)** — 受 Pong 启发，从经典 Pong 开始，逐渐升级为过场动画和更狂野的 4D 玩法。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-11-11（来源估计）。类似《Pong》。AI 工具 / 引擎：Fable 5.2 · 未注明引擎。
   ![Tennis 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/tennis.webp)
 - **[Pocket Skatepark](https://studio.sandbox.game/play/0ab9fde7-b8e3-419a-8bf7-7b9c971d6232)** — 原创赛璐璐风格城市滑板场，含技巧 / 连招、得分挑战、配色模式 / 自由滑板、排行榜、任务和 NPC。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-28（来源估计）。AI 工具 / 引擎：未注明 · Three.js、Sandbox Studio。
   ![Pocket Skatepark 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/pocket-skatepark.webp)
