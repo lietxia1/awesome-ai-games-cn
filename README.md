@@ -1,6 +1,6 @@
 # AI 制作的游戏合集 / Awesome AI-Built Games（中文版）
 
-本合集收录 144 款主要由 AI 编写代码、可直接游玩的游戏，大多点开链接就能在浏览器里玩，少数需下载或在手机上玩。每个条目都注明了可玩链接和 AI 工具 / 引擎，36 款配有截图。
+本合集收录 147 款主要由 AI 编写代码、可直接游玩的游戏，大多点开链接就能在浏览器里玩，少数需下载或在手机上玩。每个条目都注明了可玩链接和 AI 工具 / 引擎，36 款配有截图。
 
 > ⭐ 高星口径：这里的星数指游戏本身的开源 GitHub 仓库星数，不是本合集仓库的星数，也不是可玩网站的热度。很多游戏只是可玩网站、没有公开仓库，这种没有星数可标。高星阈值为 GitHub 仓库星数 ≥ 500（≥ 1000 的只有 2 款，不足 5 款，故降到 ≥ 500），星数均为 2026-12-11 当天核对。高星游戏共 3 款：[Claude of Duty](#动作射击) 3,549 ⭐、[World of ClaudeCraft](#冒险开放世界) 2,369 ⭐、[The Long Silence](#冒险开放世界) 527 ⭐。
 
@@ -15,8 +15,8 @@
 - [附录：相关合集与生成器](#附录相关合集与生成器)
 - [贡献说明](#贡献说明)
 
-- 整理日期：2026-12-11
-- 游戏总数：**144 款**（去重后）：动作射击 29、赛车载具 24、冒险开放世界 20、模拟策略 33、解谜文字问答 21、街机复古 17
+- 整理日期：2026-12-11；2026-12-12 新增 3 款（来源：Wowcade 日榜 2026-12-11）
+- 游戏总数：**147 款**（去重后）：动作射击 30、赛车载具 24、冒险开放世界 21、模拟策略 33、解谜文字问答 22、街机复古 17
 - 截图：36 款配有截图（35 款来自 aviaryan/awesome-ai-games，1 款来自游戏本身的 GitHub 仓库），其余暂无公开截图，欢迎补充。
 - ⭐ 高星：3 款（GitHub ≥ 500 ⭐，2026-12-11 核对）——Claude of Duty 3,549 ⭐、World of ClaudeCraft 2,369 ⭐、The Long Silence 527 ⭐。
 - 来源：[lappemic/awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games) 114 款；[aviaryan/awesome-ai-games](https://github.com/aviaryan/awesome-ai-games) 35 款；重复 5 款已去重。
@@ -65,6 +65,7 @@
   ![Voxpolia 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/voxpolia.webp)
 - **[Operation Ironhold](https://starknightt.github.io/operation-ironhold/)** — 原创 Claude Opus 第一人称射击游戏，四种武器，含机瞄、后坐力、换弹，AI 敌人会掩护、包抄，可攀爬和二段跳。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-25（来源估计）。AI 工具 / 引擎：Claude Opus · 未注明引擎。
   ![Operation Ironhold 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/operation-ironhold.webp)
+- **[Rat with a Gun](https://wowcade.org/game/rat-with-a-gun/)** — 3 小时用 Claude Opus 5.5 + Three.js 做的 3D 动作肉鸽射击，扮演拿枪的老鼠打 20 波怪、每 10 波一个 Boss，有 23 把枪、13 个场景，在 CrazyGames 上玩。备注：源自 Wowcade 日榜 2026-12-11。AI 工具 / 引擎：Claude Opus 5.5 · Three.js。
 
 ## 赛车载具
 
@@ -131,6 +132,7 @@
   ![The Long Silence 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/the-long-silence.webp)
 - **[Voidlight Depths](https://kevintngo.github.io/voidlight/)** — 等距太空地牢探索游戏，整个游戏只有一个 164kB 的 HTML 文件，所有模型、贴图和音效都由代码生成。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-11-26（来源估计）。AI 工具 / 引擎：Fable 5.2 · 未注明引擎。
   ![Voidlight Depths 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/voidlight-depths.webp)
+- **[Torchlight Depths](https://kevintngo.github.io/dungeon-game/)** — 单文件不到 100kB 的火炬地牢爬行，Gemini 4 Neon 制作，着色器绘制，不操作它会自己玩。备注：源自 Wowcade 日榜 2026-12-11。AI 工具 / 引擎：Gemini 4 Neon · 未注明引擎。
 
 ## 模拟策略
 
@@ -196,6 +198,7 @@
 - **[Word Spies](https://wordspies.com/)** — 类似《行动代号》的词语游戏，任何座位都可以是真人或 LLM，给出或猜测一个词的线索，与模型合作或对抗，每条线索都会按 0–100 打分。AI 工具 / 引擎：Claude Code · React。
 - **[Waldo](https://waldo.brutefloat.com)** — 原创第一人称找沃尔多游戏，在移动的人群中找沃尔多，可在浏览器里玩，Claude 制作。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-08-29（来源估计）。AI 工具 / 引擎：Claude · 未注明引擎。
   ![Waldo 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/waldo.webp)
+- **[EBB](https://ebb.tesana.com/)** — 1 小时用 Fable 5.2 做的水形变物理平台解谜，34 关，操控由水构成的人变形过关，全程序化生成。备注：源自 Wowcade 日榜 2026-12-11。AI 工具 / 引擎：Fable 5.2 · 未注明引擎。
 
 ## 街机复古
 
@@ -237,4 +240,4 @@
 
 ---
 
-*来源：[lappemic/awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games) 与 [aviaryan/awesome-ai-games](https://github.com/aviaryan/awesome-ai-games)，整理于 2026-12-11。截图来自 aviaryan/awesome-ai-games。*
+*来源：[lappemic/awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games) 与 [aviaryan/awesome-ai-games](https://github.com/aviaryan/awesome-ai-games)，整理于 2026-12-11；2026-12-12 新增 3 款来源：[Wowcade 日榜 2026-12-11](http://wowcade.org/blog/ai-games-2026-12-11/)。截图来自 aviaryan/awesome-ai-games。*
