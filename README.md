@@ -1,6 +1,6 @@
 # AI 制作的游戏合集 / Awesome AI-Built Games（中文版）
 
-本合集收录 147 款主要由 AI 编写代码、可直接游玩的游戏，大多点开链接就能在浏览器里玩，少数需下载或在手机上玩。每个条目都注明了可玩链接和 AI 工具 / 引擎，36 款配有截图。
+本合集收录 149 款主要由 AI 编写代码、可直接游玩的游戏，大多点开链接就能在浏览器里玩，少数需下载或在手机上玩。每个条目都注明了可玩链接和 AI 工具 / 引擎，36 款配有截图。
 
 > ⭐ 高星口径：这里的星数指游戏本身的开源 GitHub 仓库星数，不是本合集仓库的星数，也不是可玩网站的热度。很多游戏只是可玩网站、没有公开仓库，这种没有星数可标。高星阈值为 GitHub 仓库星数 ≥ 500（≥ 1000 的只有 2 款，不足 5 款，故降到 ≥ 500），星数均为 2026-12-11 当天核对。高星游戏共 3 款：[Claude of Duty](#动作射击) 3,549 ⭐、[World of ClaudeCraft](#冒险开放世界) 2,369 ⭐、[The Long Silence](#冒险开放世界) 527 ⭐。
 
@@ -15,8 +15,8 @@
 - [附录：相关合集与生成器](#附录相关合集与生成器)
 - [贡献说明](#贡献说明)
 
-- 整理日期：2026-12-11；2026-12-12 新增 3 款（来源：Wowcade 日榜 2026-12-11）
-- 游戏总数：**147 款**（去重后）：动作射击 30、赛车载具 24、冒险开放世界 21、模拟策略 33、解谜文字问答 22、街机复古 17
+- 整理日期：2026-12-11；2026-12-12 新增 5 款（来源：Wowcade 日榜 2026-12-11）
+- 游戏总数：**149 款**（去重后）：动作射击 30、赛车载具 24、冒险开放世界 21、模拟策略 33、解谜文字问答 23、街机复古 18
 - 截图：36 款配有截图（35 款来自 aviaryan/awesome-ai-games，1 款来自游戏本身的 GitHub 仓库），其余暂无公开截图，欢迎补充。
 - ⭐ 高星：3 款（GitHub ≥ 500 ⭐，2026-12-11 核对）——Claude of Duty 3,549 ⭐、World of ClaudeCraft 2,369 ⭐、The Long Silence 527 ⭐。
 - 来源：[lappemic/awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games) 114 款；[aviaryan/awesome-ai-games](https://github.com/aviaryan/awesome-ai-games) 35 款；重复 5 款已去重。
@@ -199,6 +199,7 @@
 - **[Waldo](https://waldo.brutefloat.com)** — 原创第一人称找沃尔多游戏，在移动的人群中找沃尔多，可在浏览器里玩，Claude 制作。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-08-29（来源估计）。AI 工具 / 引擎：Claude · 未注明引擎。
   ![Waldo 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/waldo.webp)
 - **[EBB](https://ebb.tesana.com/)** — 1 小时用 Fable 5.2 做的水形变物理平台解谜，34 关，操控由水构成的人变形过关，全程序化生成。备注：源自 Wowcade 日榜 2026-12-11。AI 工具 / 引擎：Fable 5.2 · 未注明引擎。
+- **[AxialSprint](https://axialsprint.base44.app/)** — 60 秒找头颅 CT 解剖结构的教学游戏，教非放射科医生读片，准确率优先、连击加分，含先学后玩和错题回顾，仅作教学、非医疗建议。备注：源自 Wowcade 日榜 2026-12-11。AI 工具 / 引擎：Claude Fable 5.2、Claude Opus 5.5 · 未注明引擎。
 
 ## 街机复古
 
@@ -222,6 +223,7 @@
   ![Pocket Skatepark 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/pocket-skatepark.webp)
 - **[Claybound](https://claybound-56949.web.app/)** — 原创黏土风格 3D 平台游戏，含关卡、金币和障碍。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-26（来源估计）。AI 工具 / 引擎：未注明 · Three.js。
   ![Claybound 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/claybound.webp)
+- **[Axe Through](https://wowcade.org/game/axe-through/)** — 2 小时用 Opus 5.5 + Three.js 做的 3D 进阶街机游戏，用旋转飞斧劈开荆棘障碍，赚 Wins 解锁新斧、升级、转生，在 CrazyGames 上玩。备注：源自 Wowcade 日榜 2026-12-11。AI 工具 / 引擎：Claude Opus 5.5 · Three.js。
 
 ## 附录：相关合集与生成器
 
@@ -240,4 +242,4 @@
 
 ---
 
-*来源：[lappemic/awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games) 与 [aviaryan/awesome-ai-games](https://github.com/aviaryan/awesome-ai-games)，整理于 2026-12-11；2026-12-12 新增 3 款来源：[Wowcade 日榜 2026-12-11](http://wowcade.org/blog/ai-games-2026-12-11/)。截图来自 aviaryan/awesome-ai-games。*
+*来源：[lappemic/awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games) 与 [aviaryan/awesome-ai-games](https://github.com/aviaryan/awesome-ai-games)，整理于 2026-12-11；2026-12-12 新增 5 款来源：[Wowcade 日榜 2026-12-11](http://wowcade.org/blog/ai-games-2026-12-11/)。截图来自 aviaryan/awesome-ai-games。*
