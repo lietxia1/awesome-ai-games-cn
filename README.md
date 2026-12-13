@@ -1,6 +1,6 @@
 # AI 制作的游戏合集 / Awesome AI-Built Games（中文版）
 
-本合集收录 149 款主要由 AI 编写代码、可直接游玩的游戏，大多点开链接就能在浏览器里玩，少数需下载或在手机上玩。每个条目都注明了可玩链接和 AI 工具 / 引擎，36 款配有截图。
+本合集收录 165 款主要由 AI 编写代码、可直接游玩的游戏，大多点开链接就能在浏览器里玩，少数需下载或在手机上玩。每个条目都注明了可玩链接和 AI 工具 / 引擎，36 款配有截图。
 
 > ⭐ 高星口径：这里的星数指游戏本身的开源 GitHub 仓库星数，不是本合集仓库的星数，也不是可玩网站的热度。很多游戏只是可玩网站、没有公开仓库，这种没有星数可标。高星阈值为 GitHub 仓库星数 ≥ 500（≥ 1000 的只有 2 款，不足 5 款，故降到 ≥ 500），星数均为 2026-12-11 当天核对。高星游戏共 3 款：[Claude of Duty](#动作射击) 3,549 ⭐、[World of ClaudeCraft](#冒险开放世界) 2,369 ⭐、[The Long Silence](#冒险开放世界) 527 ⭐。
 
@@ -15,8 +15,8 @@
 - [附录：相关合集与生成器](#附录相关合集与生成器)
 - [贡献说明](#贡献说明)
 
-- 整理日期：2026-12-11；2026-12-12 新增 5 款（来源：Wowcade 日榜 2026-12-11）
-- 游戏总数：**149 款**（去重后）：动作射击 30、赛车载具 24、冒险开放世界 21、模拟策略 33、解谜文字问答 23、街机复古 18
+- 整理日期：2026-12-11；2026-12-12 新增 5 款（来源：Wowcade 日榜 2026-12-11）；2026-12-13 新增 16 款（来源：Wowcade 日榜 2026-12-10、2026-12-13）
+- 游戏总数：**165 款**（去重后）：动作射击 31、赛车载具 27、冒险开放世界 28、模拟策略 35、解谜文字问答 24、街机复古 20
 - 截图：36 款配有截图（35 款来自 aviaryan/awesome-ai-games，1 款来自游戏本身的 GitHub 仓库），其余暂无公开截图，欢迎补充。
 - ⭐ 高星：3 款（GitHub ≥ 500 ⭐，2026-12-11 核对）——Claude of Duty 3,549 ⭐、World of ClaudeCraft 2,369 ⭐、The Long Silence 527 ⭐。
 - 来源：[lappemic/awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games) 114 款；[aviaryan/awesome-ai-games](https://github.com/aviaryan/awesome-ai-games) 35 款；重复 5 款已去重。
@@ -66,6 +66,7 @@
 - **[Operation Ironhold](https://starknightt.github.io/operation-ironhold/)** — 原创 Claude Opus 第一人称射击游戏，四种武器，含机瞄、后坐力、换弹，AI 敌人会掩护、包抄，可攀爬和二段跳。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-25（来源估计）。AI 工具 / 引擎：Claude Opus · 未注明引擎。
   ![Operation Ironhold 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/operation-ironhold.webp)
 - **[Rat with a Gun](https://wowcade.org/game/rat-with-a-gun/)** — 3 小时用 Claude Opus 5.5 + Three.js 做的 3D 动作肉鸽射击，扮演拿枪的老鼠打 20 波怪、每 10 波一个 Boss，有 23 把枪、13 个场景，在 CrazyGames 上玩。备注：源自 Wowcade 日榜 2026-12-11。AI 工具 / 引擎：Claude Opus 5.5 · Three.js。
+- **[Black Rain: Requiem](https://wowcade.org/game/black-rain-requiem/)** — 雨夜欧洲废城里打感染者浪潮的第一人称射击，Three.js 制作。备注：源自 Wowcade 日榜 2026-12-13。AI 工具 / 引擎：GPT-6.3 Astra · Three.js。
 
 ## 赛车载具
 
@@ -103,6 +104,9 @@
 - **[Tesla Roadster League](https://ragingbot.app/roadster)** — 原创特斯拉 Roadster 特技驾驶游戏，含多人模式；含特技公园、计时挑战、《火箭联盟》风格模式和汽车展厅。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-10-16（来源估计）。类似《火箭联盟》（特技模式）。AI 工具 / 引擎：Opus 5.5 · Three.js、Rapier。
   ![Tesla Roadster League 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/tesla-roadster-league.webp)
 - **[Lost Marbles](https://meticulai.com/games/lost-marbles/)** — 原创 50 颗弹珠大逃杀竞速，沿着积木赛道一路向下，含在线房间和道具。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-10-17（来源估计）。AI 工具 / 引擎：Claude · Three.js。
+- **[Amsterdam Canal Racer](https://wowcade.org/game/amsterdam-canal-racer/)** — 3D 阿姆斯特丹运河快艇竞速，约 1.5 公里四段赛道，三圈竞速，可漂移，也可白天或黄昏游览赛道。备注：源自 Wowcade 日榜 2026-12-10。AI 工具 / 引擎：Neon、Gemini API CLI · Three.js、Blender。
+- **[Bakuso Kickboard](https://wowcade.org/game/bakuso-kickboard/)** — 骑电动滑板车穿过东京车流赶去上班，路过车站加时间，撞碎障碍攒能量开 Limit Break，有挑战、计时和生存三种模式。备注：源自 Wowcade 日榜 2026-12-10。AI 工具 / 引擎：未注明。
+- **[Formula Racer](https://wowcade.org/game/formula-racer/)** — 夜里开 F1 跑拉斯维加斯大道，两圈、7 个对手，带 ERS 和 DRS。备注：源自 Wowcade 日榜 2026-12-13。AI 工具 / 引擎：GPT 6.3 Astra · 未注明引擎。
   ![Lost Marbles 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/lost-marbles.webp)
 
 ## 冒险开放世界
@@ -133,6 +137,13 @@
 - **[Voidlight Depths](https://kevintngo.github.io/voidlight/)** — 等距太空地牢探索游戏，整个游戏只有一个 164kB 的 HTML 文件，所有模型、贴图和音效都由代码生成。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-11-26（来源估计）。AI 工具 / 引擎：Fable 5.2 · 未注明引擎。
   ![Voidlight Depths 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/voidlight-depths.webp)
 - **[Torchlight Depths](https://kevintngo.github.io/dungeon-game/)** — 单文件不到 100kB 的火炬地牢爬行，Gemini 4 Neon 制作，着色器绘制，不操作它会自己玩。备注：源自 Wowcade 日榜 2026-12-11。AI 工具 / 引擎：Gemini 4 Neon · 未注明引擎。
+- **[Crosstown](https://wowcade.org/game/crosstown/)** — 按比例复刻的曼哈顿开放世界早期预览，能开车、步行、开直升机，还有抓钩、警察追逐、地铁和公交，首个任务是开走麦迪逊广场公园旁的红色轿跑。备注：源自 Wowcade 日榜 2026-12-10。AI 工具 / 引擎：Fable 5.2 · Three.js、Blender。
+- **[Ramayana: The Sacred Fires](https://wowcade.org/game/ramayana-the-sacred-fires/)** — 扮演罗摩的第三人称动作冒险，在丹达卡森林里拉弓护卫贤者，绳索箭、火焰箭、风箭各有用途，还有飞行和神龛。备注：源自 Wowcade 日榜 2026-12-10。AI 工具 / 引擎：Fable 5.2 · 未注明引擎。
+- **[The Water Road](https://bike-road.apps.siddz.com/)** — 骑单车逛山谷的开放世界，沿着土路穿过草地和石拱水渠，没有对手和时间限制。备注：源自 Wowcade 日榜 2026-12-10。AI 工具 / 引擎：MiniMax M4 · 未注明引擎。
+- **[The Wandering House](https://wowcade.org/game/the-wandering-house/)** — 开一座四条腿的发条房子在山丘上走，还能离开舵轮进屋里探索。备注：源自 Wowcade 日榜 2026-12-13。AI 工具 / 引擎：GPT-6.3 Astra · 未注明引擎。
+- **[Sunwind](https://wowcade.org/game/sunwind/)** — 骑单车穿过向日葵田、鸭子池塘和风车，远处有座空中城堡，X 上 8786 个赞。备注：源自 Wowcade 日榜 2026-12-13。AI 工具 / 引擎：GPT-6.3 Astra · 未注明引擎。
+- **[Ink, Then Mountains](https://flowith-ai.github.io/OpenShanshui/examples/web/)** — 水墨山水短片加可飞进去的 3D 场景，Nano Banana 3 画了 17 座山，代码转成 570 座峰。备注：源自 Wowcade 日榜 2026-12-13。AI 工具 / 引擎：GPT-6.3 Astra、Nano Banana 3、Codex、Claude Code · 未注明引擎。
+- **[触碰记忆的探索游戏](https://play-v121.workspace-999917.chatgpt.site/)** — 日文 3D 探索小游戏，在傍晚的公园里走走、触碰记忆。备注：源自 Wowcade 日榜 2026-12-13。AI 工具 / 引擎：GPT-6.3 Astra · 未注明引擎。
 
 ## 模拟策略
 
@@ -172,6 +183,8 @@
 - **[Alder Valley Rail Atelier](https://alder-valley-rail-atelier.nickfromlater.chatgpt.site)** — 原创模型铁路模拟器，可互动的布局，无外部素材。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-08（来源估计）。AI 工具 / 引擎：Astra · Three.js。
   ![Alder Valley Rail Atelier 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/alder-valley-rail-atelier.webp)
 - **[King's Gambit](https://medieval-3d-chess.rork.app/)** — 原创 3D 国际象棋，带战斗演出，可在浏览器里完整游玩。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-08-02（来源估计）。AI 工具 / 引擎：未注明。
+- **[Ashgate](https://wowcade.org/game/ashgate/)** — 科幻回合制 RPG，夜里在九号反应堆里跟随拿长柄刀的机械师冒险，一个机械师、一把长柄刀、一个拉杆。备注：源自 Wowcade 日榜 2026-12-10。AI 工具 / 引擎：fal、Fable 5.2 · 未注明引擎。
+- **[弱小バスケ部！！](https://tapit.cool/?post=db732b43-78f9-4a54-a630-b7bc1875058f&v=2&sl=ja)** — 日文高中篮球经营模拟，带一支弱小的一年级球队变强，目标打进全国大赛和冬季杯。备注：源自 Wowcade 日榜 2026-12-10。AI 工具 / 引擎：未注明。
   ![King's Gambit 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/kings-gambit.webp)
 
 ## 解谜文字问答
@@ -200,6 +213,7 @@
   ![Waldo 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/waldo.webp)
 - **[EBB](https://ebb.tesana.com/)** — 1 小时用 Fable 5.2 做的水形变物理平台解谜，34 关，操控由水构成的人变形过关，全程序化生成。备注：源自 Wowcade 日榜 2026-12-11。AI 工具 / 引擎：Fable 5.2 · 未注明引擎。
 - **[AxialSprint](https://axialsprint.base44.app/)** — 60 秒找头颅 CT 解剖结构的教学游戏，教非放射科医生读片，准确率优先、连击加分，含先学后玩和错题回顾，仅作教学、非医疗建议。备注：源自 Wowcade 日榜 2026-12-11。AI 工具 / 引擎：Claude Fable 5.2、Claude Opus 5.5 · 未注明引擎。
+- **[Paint the World](https://wowcade.org/game/paint-the-world/)** — 按住拖动给一座灰色浮岛上色，8 个东西全活过来，音乐也是代码生成的。备注：源自 Wowcade 日榜 2026-12-13。AI 工具 / 引擎：MiniMax M4、MiniMax Code · 未注明引擎。
 
 ## 街机复古
 
@@ -224,6 +238,8 @@
 - **[Claybound](https://claybound-56949.web.app/)** — 原创黏土风格 3D 平台游戏，含关卡、金币和障碍。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-09-26（来源估计）。AI 工具 / 引擎：未注明 · Three.js。
   ![Claybound 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/claybound.webp)
 - **[Axe Through](https://wowcade.org/game/axe-through/)** — 2 小时用 Opus 5.5 + Three.js 做的 3D 进阶街机游戏，用旋转飞斧劈开荆棘障碍，赚 Wins 解锁新斧、升级、转生，在 CrazyGames 上玩。备注：源自 Wowcade 日榜 2026-12-11。AI 工具 / 引擎：Claude Opus 5.5 · Three.js。
+- **[怪盗ルナール](https://wowcade.org/game/kaitou-renard/)** — 扮演怪盗潜入博物馆偷三件宝物，先记住潜入计划，再躲开警卫和灯光，只用左右移动。备注：源自 Wowcade 日榜 2026-12-10。AI 工具 / 引擎：Suno（主题曲）· 未注明引擎。
+- **[布団がふっとんだ](https://wowcade.org/game/futon-ga-futtonda/)** — 日语梗小游戏，用被子拍打被子把它拍飞比远，飞行途中会遇到相扑选手、卡车和 UFO。备注：源自 Wowcade 日榜 2026-12-10。AI 工具 / 引擎：Claude · 未注明引擎。
 
 ## 附录：相关合集与生成器
 
@@ -242,4 +258,4 @@
 
 ---
 
-*来源：[lappemic/awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games) 与 [aviaryan/awesome-ai-games](https://github.com/aviaryan/awesome-ai-games)，整理于 2026-12-11；2026-12-12 新增 5 款来源：[Wowcade 日榜 2026-12-11](http://wowcade.org/blog/ai-games-2026-12-11/)。截图来自 aviaryan/awesome-ai-games。*
+*来源：[lappemic/awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games) 与 [aviaryan/awesome-ai-games](https://github.com/aviaryan/awesome-ai-games)，整理于 2026-12-11；2026-12-12 新增 5 款来源：[Wowcade 日榜 2026-12-11](http://wowcade.org/blog/ai-games-2026-12-11/)；2026-12-13 新增 16 款来源：[Wowcade 日榜 2026-12-10](http://wowcade.org/blog/ai-games-2026-12-10/)、[Wowcade 日榜 2026-12-13](http://wowcade.org/blog/ai-games-2026-12-13/)。截图来自 aviaryan/awesome-ai-games。*
