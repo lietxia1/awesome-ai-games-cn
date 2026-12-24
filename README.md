@@ -67,6 +67,7 @@
   ![Operation Ironhold 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/operation-ironhold.webp)
 - **[Rat with a Gun](https://wowcade.org/game/rat-with-a-gun/)** — 3 小时用 Claude Opus 5.5 + Three.js 做的 3D 动作肉鸽射击，扮演拿枪的老鼠打 20 波怪、每 10 波一个 Boss，有 23 把枪、13 个场景，在 CrazyGames 上玩。备注：源自 Wowcade 日榜 2026-12-11。AI 工具 / 引擎：Claude Opus 5.5 · Three.js。
 - **[Black Rain: Requiem](https://wowcade.org/game/black-rain-requiem/)** — 雨夜欧洲废城里打感染者浪潮的第一人称射击，Three.js 制作。备注：源自 Wowcade 日榜 2026-12-13。AI 工具 / 引擎：GPT-6.3 Astra · Three.js。
+- **[Special Striker（特戰突擊手）](https://games.poisongames.workers.dev/zh/games/special-striker/)** — 第一人称射击游戏，独自潜入海岛完成 30 个任务，14 种武器，可驾驶越野车和摩托车；也可以用邀请链接和朋友联机，3 对 3 对战或最多 6 人合作。免费、无需注册，网站有广告；界面为繁体中文。AI 工具 / 引擎：Claude Code（Claude Opus 5.6） · Three.js。
 
 ## 赛车载具
 
