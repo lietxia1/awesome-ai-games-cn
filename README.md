@@ -232,6 +232,7 @@
 - **[Super Jumper](https://super-jumper-game.web.app/)** — 马里奥风格平台游戏，含物理跳跃、敌人、加速道具和终点线。类似《超级马里奥》。AI 工具 / 引擎：未注明 · Matter.js。
 - **[Worrrrld!](https://www.worrrrld.com/)** — 玩一局 30 秒小游戏，然后发链接给朋友玩完全相同的一局，得分高者获胜。AI 工具 / 引擎：Claude Code · Next.js。
 - **[Tennis](https://tennis.sixfingerpunch.com/)** — 受 Pong 启发，从经典 Pong 开始，逐渐升级为过场动画和更狂野的 4D 玩法。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-11-11（来源估计）。类似《Pong》。AI 工具 / 引擎：Fable 5.2 · 未注明引擎。
+- **[按键时代](https://xianliflc.github.io/java_port_games/)** — 按键手机时代 Java 老游戏的非官方移植版，浏览器可玩 4 个，含回合制和动作 RPG。备注：移植版，美术和剧情来自原版。AI 工具 / 引擎：Claude、Grok · Godot。
   ![Tennis 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/tennis.webp)
 - **[Pocket Skatepark](https://studio.sandbox.game/play/0ab9fde7-b8e3-419a-8bf7-7b9c971d6232)** — 原创赛璐璐风格城市滑板场，含技巧 / 连招、得分挑战、配色模式 / 自由滑板、排行榜、任务和 NPC。备注：源自 aviaryan/awesome-ai-games；上线时间约 2026-07-28（来源估计）。AI 工具 / 引擎：未注明 · Three.js、Sandbox Studio。
   ![Pocket Skatepark 截图](https://raw.githubusercontent.com/aviaryan/awesome-ai-games/main/images/pocket-skatepark.webp)
